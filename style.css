@@ -1,225 +1,120 @@
-/* ==========================
-        RESET
-========================== */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
+
+#btn {
+    background-color: red;
+    color: white;
+    margin-left: 30px;
+    margin-right: 30px;
+    border-radius: 4px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border:none;
+    font-weight: lighter;
+}
+
+.form {
+    width: 320px;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 5px;
+    background-color: rgba(0,0,0,0.7);
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-family: sans-serif;
+    
+}
+
+input{
+    padding: 10px;
+    font-size: 16px;
+    border:none;
+    border-radius: 4px;
+    margin-top: -5px;
+    margin-left: 30px;
+    margin-right: 30px;
+    background-color:grey;
+    
+}
+
+#rem{
+    margin-right: 280px;
+    margin-top: 5px;  
+    transform: scale(1.1); 
+}
+
+#label{
+    margin-left: 42px;
+    margin-top: -32px;
+    color: white;
+    font-size: 12px;
+}
+
+
+h5{
+    margin-left: 220px;
+    margin-top: -30px;
+    color: white;
+    font-size: small;
+    font-weight: lighter;
+}
+
+p{
+    color: white;
+    margin-left: 34px;
+     font-size: medium;
+    font-weight: lighter;
+}
+
+a{
+    text-decoration: none;
+   
+}
+
+#h1{
+   margin-top: 18px;
+   margin-bottom: 1px;
+   color: white;
+   margin-left: 30px;
+    
 }
 
 body{
-    background:url("netflix.jpg") center/cover no-repeat;
-    min-height:100vh;
+    background-image: url(../public/netflix.jpg);
 }
 
-/* ==========================
-        OVERLAY
-========================== */
-
-.overlay{
-    min-height:100vh;
-    background:rgba(0,0,0,0.5);
+#p1{
+    margin-top: 4px;
+     font-size: small;
+    font-weight: lighter;
 }
 
-/* ==========================
-        HEADER
-========================== */
-
-header{
-    padding:25px 50px;
+#strong{
+   
+    font-weight: 540;
+    font-size: larger;
 }
 
-.logo{
-    width:170px;
+#p2{
+     font-size: small;
+    font-weight: lighter;
+    margin-top: -10px;
 }
 
-/* ==========================
-        LOGIN BOX
-========================== */
 
-.login-container{
-    width:100%;
-    max-width:420px;
-
-    margin:30px auto;
-
-    background:rgba(0,0,0,0.5);
-
-    padding:60px;
-
-    border-radius:8px;
-}
-
-.login-container h1{
-    color:white;
-    margin-bottom:30px;
-    font-size:32px;
-}
-
-/* ==========================
-        FORM
-========================== */
-
-form{
-    display:flex;
-    flex-direction:column;
-}
-
-form input{
-    width:100%;
-    padding:16px;
-
-    margin-bottom:18px;
-
-    border:none;
-    outline:none;
-
-    border-radius:5px;
-
-    background:#333;
-
-    color:white;
-
-    font-size:16px;
-}
-
-form input::placeholder{
-    color:#b3b3b3;
-}
-
-button{
-    padding:16px;
-
-    border:none;
-
-    border-radius:5px;
-
-    background:#e50914;
-
-    color:white;
-
-    font-size:17px;
-
-    font-weight:bold;
-
-    cursor:pointer;
-
-    transition:.3s;
-}
-
-button:hover{
-    background:#c11119;
-}
-
-/* ==========================
-        OPTIONS
-========================== */
-
-.options{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    margin-top:18px;
-}
-
-.options label{
-    display:flex;
-    align-items:center;
-    gap:6px;
-    color:#b3b3b3;
-    font-size:14px;
-    cursor:pointer;
+::placeholder{
+    color: white;
     
 }
 
-.options input[type="checkbox"]{
-    width:16px;
-    height:16px;
-    cursor:pointer;
-    accent-color:#e50914;
-    margin-bottom: 2.5px;
-    
+#link{
+    text-decoration: none;
+     color: blue;
 }
-
-.options a{
-    color:#b3b3b3;
-    text-decoration:none;
-    font-size:14px;
-}
-
-.options a:hover{
-    text-decoration:underline;
-}
-
-/* ==========================
-        SIGNUP
-========================== */
-
-.signup{
-    margin-top:40px;
-    color:#b3b3b3;
-}
-
-.signup a{
-    color:white;
-    text-decoration:none;
-    font-weight:bold;
-}
-
-.signup a:hover{
-    text-decoration:underline;
-}
-
-/* ==========================
-        TABLET
-========================== */
-/* 
-@media(max-width:1023px){
-
-    .logo{
-        width:140px;
-    }
-
-    .login-container{
-        max-width:400px;
-        padding:45px;
-    }
-
-} */
-
-/* ==========================
-        MOBILE
-========================== */
-/* 
-@media(max-width:767px){
-
-    header{
-        padding:20px;
-        text-align:center;
-    }
-
-    .logo{
-        width:120px;
-    }
-
-    .login-container{
-        margin:20px;
-
-        padding:35px 25px;
-
-        max-width:none;
-    }
-
-    .login-container h1{
-        font-size:28px;
-    }
-
-    .options{
-        flex-direction:column;
-        gap:10px;
-        align-items:flex-start;
-    }
-
-} */
