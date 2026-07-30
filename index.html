@@ -4,52 +4,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Netflix Login</title>
+    <title>Netflix</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-    <div class="overlay">
-
-        <header>
-            <img src="netflix-logo.jpg" alt="Netflix Logo" class="logo">
-        </header>
-
-        <div class="login-container">
-
-            <h1>Sign In</h1>
-
-            <form>
-
-                <input type="text" placeholder="Email or mobile number">
-
-                <input type="password" placeholder="Password">
-
-                <button>Sign In</button>
-
-                <div class="options">
-
-                    <label>
-                        <input type="checkbox">
-                        Remember me
-                    </label>
-
-                    <a href="#">Need help?</a>
-
-                </div>
-
-            </form>
-
-            <p class="signup">
-                New to Netflix?
-                <a href="#">Sign up now.</a>
-            </p>
-
-        </div>
+    <div class="form">
+        
+            <h1 id="h1">Sign In</h1>
+            <input type="email" id="email" placeholder="Email or Number">
+            <input type="password" name="password" id="password" placeholder="Password">
+            <button id="btn">Sign In</button>
+            <input id="rem" type="checkbox" name="remember" id="remember">
+            <label id="label"  for="remember">Remember me</label>
+           <a href="#"><h5>Need help?</h5></a>
+            <p id="p1">New to Netflix? <strong id="strong">Sign up now</strong></p>
+            
+                <p id="p2">This page is protected by Google reCAPTCHA to ensure you're not a bot.
+               <a id="link" href="#"> Learn more.</a></p>
 
     </div>
-
 </body>
 
 </html>
