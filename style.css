@@ -10,7 +10,7 @@
 }
 
 body{
-    background:url("./images/netflix.jpg") center/cover no-repeat;
+    background:url("netflix.jpg") center/cover no-repeat;
     min-height:100vh;
 }
 
