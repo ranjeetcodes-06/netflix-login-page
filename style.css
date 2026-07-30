@@ -20,7 +20,7 @@ body{
 
 .overlay{
     min-height:100vh;
-    background:rgba(0,0,0,0.75);
+    background:rgba(0,0,0,0.5);
 }
 
 /* ==========================
